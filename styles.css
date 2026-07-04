@@ -12473,3 +12473,69 @@ body {
     height: 104px !important;
   }
 }
+
+/* v86: remove the skills footnote and make featured projects symmetrical. */
+.skills-side-note {
+  display: none !important;
+}
+
+.featured-projects-grid {
+  width: min(100%, 1180px) !important;
+  margin-inline: auto !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  align-items: stretch !important;
+}
+
+.featured-project-card,
+.featured-project-card:nth-child(2),
+.featured-project-card:nth-child(3) {
+  display: grid !important;
+  grid-template-rows: auto 1fr !important;
+  min-width: 0 !important;
+  height: 100% !important;
+  transform: none !important;
+}
+
+.featured-project-card:hover,
+.featured-project-card:nth-child(2):hover,
+.featured-project-card:nth-child(3):hover {
+  transform: translateY(-6px) !important;
+}
+
+.featured-project-image,
+.featured-project-image--single,
+.featured-project-mosaic,
+.featured-project-card:nth-child(3) .featured-project-image--single {
+  width: 100% !important;
+  min-height: 0 !important;
+  aspect-ratio: 1 / 1.12 !important;
+}
+
+.featured-project-image img,
+.featured-project-image--single img,
+.featured-project-mosaic img,
+.featured-project-card:nth-child(3) .featured-project-image--single img {
+  width: 100% !important;
+  height: 100% !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  object-position: center !important;
+}
+
+.featured-project-copy {
+  display: grid;
+  align-content: start;
+  min-height: 146px;
+  padding-top: 10px !important;
+}
+
+@media (max-width: 860px) {
+  .featured-projects-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    max-width: 430px !important;
+  }
+
+  .featured-project-copy {
+    min-height: 0;
+  }
+}
