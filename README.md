@@ -11,7 +11,7 @@ This portfolio showcases design projects spanning across:
 
 ## 🔗 Live Portfolio
 
-[View Live Portfolio](https://portfolio-shaurya28.vercel.app/)
+[View Live Portfolio](https://www.asquaredesign.com/)
 
 Visit the portfolio to explore the complete collection of design work.
 
