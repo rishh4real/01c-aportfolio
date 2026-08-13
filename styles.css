@@ -169,6 +169,7 @@ img {
   .about-cover,
   .skills-page,
   .reference-page,
+  .clients-page,
   .portfolio-footer {
     background: var(--cream);
   }
@@ -181,7 +182,7 @@ img {
   }
 
   .about-cover__canvas {
-    width: min(100vw, 1028px);
+    width: min(100vw, 1180px);
     height: auto;
     min-height: 0;
     aspect-ratio: 1028 / 1468;
@@ -716,16 +717,18 @@ img {
 }
 
 .skills-page,
-.reference-page {
+.reference-page,
+.clients-page {
   display: grid;
   place-items: center;
   min-height: 0;
   overflow: visible;
-  background: #000;
+  background: var(--cream);
 }
 
 .skills-page__reference,
-.reference-page__image {
+.reference-page__image,
+.clients-page__inner {
   display: block;
   width: 100%;
   max-width: 1028px;
@@ -735,14 +738,97 @@ img {
 @media (min-width: 760px) {
   .skills-page,
   .reference-page,
+  .clients-page,
   .portfolio-footer {
     min-height: 100svh;
   }
 
   .skills-page__reference,
   .reference-page__image,
+  .clients-page__inner,
   .portfolio-footer__inner {
-    width: min(100vw, 1028px);
+    width: min(100vw, 1180px);
+    max-width: 1180px;
+  }
+}
+
+.clients-page__inner {
+  display: grid;
+  align-content: center;
+  gap: clamp(2rem, 6vw, 4.25rem);
+  aspect-ratio: 1028 / 1468;
+  padding: clamp(2.2rem, 8vw, 5.8rem);
+  background: #fffdf7;
+  color: var(--ink);
+}
+
+.clients-page__header {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+}
+
+.clients-page__header p {
+  margin: 0 0 0.45rem;
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: clamp(1.2rem, 5vw, 3rem);
+  line-height: 1;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.clients-page__header h2 {
+  margin: 0;
+  font-size: clamp(2rem, 7vw, 4.4rem);
+  line-height: 1.04;
+  letter-spacing: 0;
+}
+
+.clients-page__header span {
+  width: clamp(4rem, 15vw, 8rem);
+  height: 0.18rem;
+  margin-top: 1rem;
+  background: var(--magenta);
+}
+
+.clients-page__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(0.9rem, 3vw, 1.55rem);
+}
+
+.clients-page__grid figure {
+  display: grid;
+  place-items: center;
+  min-height: clamp(5.8rem, 21vw, 10.6rem);
+  margin: 0;
+  padding: clamp(0.85rem, 3vw, 1.7rem);
+  border: 0.08rem solid rgba(5, 5, 5, 0.08);
+  background: #fff;
+}
+
+.clients-page__grid figure:first-child {
+  grid-column: 1 / -1;
+}
+
+.clients-page__grid img {
+  width: 100%;
+  max-height: clamp(4.1rem, 15vw, 7.2rem);
+  object-fit: contain;
+}
+
+@media (min-width: 760px) {
+  .clients-page__inner {
+    gap: clamp(2.4rem, 4vw, 4rem);
+    padding: clamp(3.5rem, 5vw, 5.2rem);
+  }
+
+  .clients-page__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .clients-page__grid figure:first-child {
+    grid-column: auto;
   }
 }
 
@@ -839,6 +925,7 @@ img {
   }
 
   .portfolio-footer__inner {
-    width: min(100vw, 1028px);
+    width: min(100vw, 1180px);
+    max-width: 1180px;
   }
 }
