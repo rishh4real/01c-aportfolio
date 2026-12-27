@@ -123,7 +123,7 @@ export function EditorialHero() {
           <a href="/social">SOCIAL</a><i aria-hidden="true" />
           <span>INFLUENCE</span><i aria-hidden="true" />
           <span>WEBSITES</span><i aria-hidden="true" />
-          <a href="/visuals">PHOTO &amp; FILM ↗</a>
+          <a href="/visuals">PHOTO &amp; FILM</a>
         </p>
       </section>
 
