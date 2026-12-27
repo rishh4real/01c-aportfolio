@@ -3,3 +3,6 @@ dist/
 .playwright-mcp/
 .vscode/
 .openai/
+.next/
+.DS_Store
+*.tsbuildinfo
