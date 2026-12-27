@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 
 const navigation = [
   { label: "Work", href: "#work" },
@@ -99,7 +100,7 @@ export function EditorialHero() {
       <EditorialHeader />
       <section className="hero-magazine hero-replacement" aria-label="Ideas made visual">
         <aside className="hero-reference-rail" aria-hidden="true"><span>001</span><i /></aside>
-        <img className="hero-visual-art" src="/images/editorial/hero-ideas-made-visual-new.jpg" alt="Ideas made visual. Brands made memorable." />
+        <Image className="hero-visual-art" src="/images/editorial/hero-ideas-made-visual-new.jpg" alt="Ideas made visual. Brands made memorable." width={1691} height={930} sizes="100vw" quality={80} preload />
       </section>
 
       <section className="services-page reveal-section" id="services" aria-labelledby="services-title">
@@ -115,7 +116,7 @@ export function EditorialHero() {
             From first spark to final detail, we turn ambitious ideas into distinctive brand worlds people remember.
           </p>
         </div>
-        <img className="services-sign" src="/images/editorial/services-sign.png" alt="A Square Design graphic collage" />
+        <Image className="services-sign" src="/images/editorial/services-sign.png" alt="A Square Design graphic collage" width={1774} height={887} sizes="(max-width: 860px) 80vw, 36vw" quality={75} />
         <p className="services-strip" aria-label="Services">
           <a href="/work">BRANDING</a><i aria-hidden="true" />
           <a href="/digital">DIGITAL</a><i aria-hidden="true" />
@@ -131,11 +132,11 @@ export function EditorialHero() {
         <div className="work-grid">
           {workImages.map((image) => image.href ? (
             <a key={image.src} href={image.href} className="work-image-button" aria-label={`View ${image.alt}`}>
-              <img src={image.src} alt={image.alt} />
+              <Image src={image.src} alt={image.alt} width={1086} height={1448} sizes="(max-width: 860px) 50vw, 25vw" quality={75} />
             </a>
           ) : (
             <button key={image.src} type="button" className="work-image-button" onClick={() => setActiveImage(image)} aria-label={`View ${image.alt}`}>
-              <img src={image.src} alt={image.alt} />
+              <Image src={image.src} alt={image.alt} width={1086} height={1448} sizes="(max-width: 860px) 50vw, 25vw" quality={75} />
             </button>
           ))}
         </div>
@@ -165,7 +166,7 @@ export function EditorialHero() {
           <div className="visionary-portrait">
             <span aria-hidden="true" />
             <b aria-hidden="true">A</b>
-            <img src="/images/editorial/aadishree-cutout.png" alt="Aadishree, founder of A Square Design" />
+            <Image src="/images/editorial/aadishree-cutout.png" alt="Aadishree, founder of A Square Design" width={335} height={514} sizes="(max-width: 860px) 80vw, 35vw" />
             <small>FOUNDER<br />CREATIVE DIRECTOR</small>
             <em aria-hidden="true">A / 01</em>
           </div>
@@ -193,7 +194,7 @@ export function EditorialHero() {
             <div className="logo-marquee-track">
               {[...clientLogos, ...clientLogos].map((client, index) => (
                 <div className="marquee-logo" key={`${client.name}-${index}`} aria-hidden={index >= clientLogos.length}>
-                  <img src={client.src} alt={index < clientLogos.length ? `${client.name} logo` : ""} />
+                  <Image src={client.src} alt={index < clientLogos.length ? `${client.name} logo` : ""} width={1440} height={1440} sizes="(max-width: 860px) 200px, 300px" quality={75} />
                 </div>
               ))}
             </div>
@@ -216,7 +217,7 @@ export function EditorialHero() {
             <a href="https://www.instagram.com/aadishreeee/?__pwa=1" target="_blank" rel="noreferrer" aria-label="Follow Aadishree Arora on Instagram" className="contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.8" r="1" /></svg></a>
             <a href="https://www.linkedin.com/in/aadishree-arora/" target="_blank" rel="noreferrer" aria-label="Connect with Aadishree Arora on LinkedIn" className="contact-icon linkedin-icon">in</a>
           </div>
-          <img className="contact-envelope" src="/images/editorial/contact-envelope.png" alt="Blue envelope with a colourful letter" />
+          <Image className="contact-envelope" src="/images/editorial/contact-envelope.png" alt="Blue envelope with a colourful letter" width={1448} height={1086} sizes="(max-width: 860px) 65vw, 35vw" quality={75} />
         </div>
         <aside className="contact-services" aria-labelledby="services-title">
           <span id="services-title">ALL SERVICES</span>
@@ -233,7 +234,7 @@ export function EditorialHero() {
             <p>Contact us to know more and enquire.</p>
             <a href="https://wa.me/917042323641?text=Hey%20Aadishree%2C%20I%20just%20want%20to%20connect%20regarding%20your%20services." target="_blank" rel="noreferrer">ENQUIRE ↗</a>
           </div>
-          <img className="contact-paper-signature" src="/images/editorial/client-paper-logo.png" alt="A Square Designs" />
+          <Image className="contact-paper-signature" src="/images/editorial/client-paper-logo.png" alt="A Square Designs" width={1312} height={1199} sizes="160px" quality={75} />
         </aside>
       </section>
 
