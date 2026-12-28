@@ -46,6 +46,11 @@ export default function VisualsPage() {
         ))}
       </section>
 
+      <section className="visuals-video-enquiry" aria-labelledby="video-enquiry-title">
+        <h2 id="video-enquiry-title">Looking for video samples?</h2>
+        <p>Reach out to us directly and we&apos;ll share our film work with you.</p>
+        <a href="mailto:projects@asquaredesign.com?subject=Video%20samples%20enquiry">GET IN TOUCH ↗</a>
+      </section>
       <footer className="visuals-footer"><span>VISUALS ARCHIVE / 2026</span><span>7 WORKS / PHOTO &amp; FILM</span></footer>
     </main>
   );

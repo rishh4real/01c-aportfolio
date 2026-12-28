@@ -28,6 +28,7 @@ const clientLogos = [
   { name: "Samak", src: "/images/editorial/clients-samak.png" },
   { name: "Thomas Cook", src: "/images/editorial/clients-thomas-cook.png" },
   { name: "SOTC", src: "/images/editorial/clients-sotc.png" },
+  { name: "Katrankaari", src: "/images/editorial/clients-katrankaari.png" },
 ];
 
 function indiaTime() {
@@ -193,7 +194,7 @@ export function EditorialHero() {
           <div className="logo-marquee" aria-label="Our client logos">
             <div className="logo-marquee-track">
               {[...clientLogos, ...clientLogos].map((client, index) => (
-                <div className="marquee-logo" key={`${client.name}-${index}`} aria-hidden={index >= clientLogos.length}>
+                <div className="marquee-logo" data-client={client.name} key={`${client.name}-${index}`} aria-hidden={index >= clientLogos.length}>
                   <Image src={client.src} alt={index < clientLogos.length ? `${client.name} logo` : ""} width={1440} height={1440} sizes="(max-width: 860px) 200px, 300px" quality={75} />
                 </div>
               ))}

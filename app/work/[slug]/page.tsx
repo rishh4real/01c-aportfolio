@@ -13,6 +13,11 @@ type Project = {
 };
 
 const projects: Record<string, Project> = {
+  katrankaari: {
+    number: "06", name: "Katrankaari", category: "Brand identity & exhibition", intro: "A visual identity and exhibition materials for a textile upcycling initiative.",
+    palette: { base: "#f7e9dd", surface: "#ffffff", ink: "#651529" },
+    boards: [["introduction", "Katrankaari introduction and upcycled products"], ["banner-standee", "Katrankaari banner and standee designs"], ["exhibition", "Katrankaari exhibition stall"]].map(([name, alt]) => ({ src: `/images/katrankaari/${name}.jpg`, alt })),
+  },
   bubbl: {
     number: "01", name: "Bubbl", category: "Brand identity", intro: "A playful bubble tea identity that turns every sip into a soft, sensory experience.",
     palette: { base: "#f5e8f6", surface: "#ffffff", ink: "#41210c" },
@@ -60,7 +65,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
     </section>
     <section className="case-gallery" aria-label={`${project.name} project boards`}>
       {project.boards.map((board, index) => <figure className={index === 0 ? "case-board case-board-lead" : "case-board"} key={board.src}>
-        <Image src={board.src} alt={board.alt} width={1920} height={1080} sizes="(max-width: 760px) 100vw, 82vw" preload={index === 0} quality={75} />
+        <Image src={board.src} alt={board.alt} width={slug === "katrankaari" ? 2000 : 1920} height={slug === "katrankaari" ? 1414 : 1080} sizes="(max-width: 760px) 100vw, 82vw" preload={index === 0} quality={75} />
       </figure>)}
     </section>
     <footer className="case-footer"><Link href={`/work#${slug}`}>← BACK TO {project.name.toUpperCase()}</Link><span>PROJECT {project.number} / A SQUARE DESIGNS</span></footer>
