@@ -64,7 +64,7 @@ html { background: var(--cream); scroll-behavior: auto; }
 body { margin: 0; overflow-x: hidden; color: var(--ink); background-color: var(--cream); background-image: var(--paper); background-size: 630px; font-family: var(--body); }
 a { color: inherit; }
 
-.editorial-page { min-height: 100svh; padding: 0 var(--edge); overflow: hidden; }
+.editorial-page { min-height: 100svh; padding: 0 var(--edge); overflow: clip; }
 .editorial-header { display: grid; grid-template-columns: 32% 37% 18% 13%; height: var(--header-h); border-bottom: 1px solid var(--ink); background: var(--cream); }
 .masthead { display: flex; align-items: center; gap: clamp(.45rem, .78vw, .8rem); padding: 0 .62rem; font-family: var(--display); text-decoration: none; }
 .masthead-name { display: block; font-size: clamp(1.05rem, 1.55vw, 1.75rem); font-weight: 700; letter-spacing: -.055em; line-height: .9; white-space: nowrap; }
@@ -293,7 +293,8 @@ h1 { position: relative; width: 100%; height: 100%; margin: 0; }
 .hero-magazine.hero-replacement { height: 100svh; min-height: 100svh; }.hero-visual-art { width: 100% !important; height: 100% !important; max-width: none; max-height: none; object-fit: cover !important; object-position: center; }
 
 /* Keep the navigation-to-hero seam to one clean, continuous rule. */
-.editorial-header { position: relative; z-index: 3; border-bottom: 1px solid var(--ink); }.hero-magazine.hero-replacement { margin-top: -1px; border-top: 0; }
+.editorial-header { position: sticky; top: 0; z-index: 30; border-bottom: 1px solid var(--ink); }.hero-magazine.hero-replacement { margin-top: -1px; border-top: 0; }
+#work, #studio, #clients, #contact { scroll-margin-top: 4rem; }
 
 /* On phones the complete landscape artwork fits the screen without cropping. */
 @media (max-width: 860px) {
