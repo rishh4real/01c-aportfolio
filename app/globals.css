@@ -283,6 +283,16 @@ h1 { position: relative; width: 100%; height: 100%; margin: 0; }
 /* The email follows the signature orange rule at the end of Aadishree's bio. */
 .about-page .visionary-copy::after { order: 1; }.about-page .visionary-copy .visionary-email { order: 2; margin-top: .7rem; }
 
+/* Keep the founder portrait proportional and improve desktop reading sizes. */
+.about-page .visionary-portrait img { width: auto; }
+@media (min-width: 861px) {
+  .magazine-nav a { font-size: clamp(.9rem, .9vw, 1rem); }
+  .local-time, .start-project { font-size: clamp(.75rem, .8vw, .9rem); }
+  .about-page .story-lead { font-size: clamp(1rem, 1.1vw, 1.2rem); }
+  .about-page .visionary-copy p { font-size: clamp(1rem, 1.1vw, 1.2rem); line-height: 1.3; }
+  .about-page .visionary-copy .visionary-intro { font-size: clamp(1.2rem, 1.4vw, 1.5rem); }
+}
+
 /* The hero colour field begins immediately after its numbered rail. */
 .hero-magazine.hero-replacement { grid-template-columns: clamp(2rem, 3vw, 3.25rem) minmax(0, 1fr); }.hero-reference-rail { left: 0; width: clamp(2rem, 3vw, 3.25rem); }.hero-reference-rail i { flex: 0 0 auto; width: 1px; height: calc(100% - clamp(4rem, 6vw, 5.5rem)); max-height: none; margin-top: clamp(1.2rem, 2.5vw, 2.5rem); }.hero-visual-art { grid-column: 2; justify-self: start; width: 100% !important; height: 100% !important; max-width: 100%; max-height: 100%; object-fit: contain !important; object-position: left center; }
 
