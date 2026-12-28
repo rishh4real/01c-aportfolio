@@ -11,7 +11,7 @@ export default function DigitalPage() {
   return (
     <main className="digital-index">
       <header className="digital-header">
-        <Link href="/">A SQUARE DESIGNS</Link><span>WORK / WEB DEVELOPMENT</span><Link href="/#work">← HOME</Link>
+        <Link href="/">A SQUARE DESIGN</Link><span>WORK / WEB DEVELOPMENT</span><Link href="/work">← WORK</Link>
       </header>
       <section className="digital-title"><span>03 / DIGITAL</span><h1>BUILT FOR<br />THE WEB.</h1><p>Websites with clarity, character and purpose.</p></section>
       <section className="digital-list" aria-label="Web development projects">

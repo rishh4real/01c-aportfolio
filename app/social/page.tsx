@@ -16,7 +16,7 @@ const campaigns: Campaign[] = [
 
 export default function SocialPage() {
   return <main className="social-index">
-    <header className="social-header"><Link href="/">A SQUARE DESIGNS</Link><span>WORK / SOCIAL</span><Link href="/#work">← HOME</Link></header>
+    <header className="social-header"><Link href="/">A SQUARE DESIGN</Link><span>WORK / SOCIAL</span><Link href="/work">← WORK</Link></header>
     <section className="social-intro"><span>SELECTED WORK / SOCIAL ARCHIVE</span><h1>SOCIAL.</h1><p>Campaigns, content systems and social worlds built to be seen.</p></section>
     <section className="social-list" aria-label="Social media work">
       {campaigns.map((campaign, index) => <article className="social-project" key={campaign.number}>

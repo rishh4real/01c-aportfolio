@@ -60,8 +60,8 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
 
   return <main className="case-study" style={style}>
     <header className="case-header">
-      <Link href="/" aria-label="Back to A Square Design">A SQUARE DESIGNS</Link>
-      <Link href={`/work#${slug}`}>← BACK TO BRANDING</Link>
+      <Link href="/" aria-label="Back to A Square Design">A SQUARE DESIGN</Link>
+      <Link href={`/branding#${slug}`}>← BACK TO BRANDING</Link>
     </header>
     <section className="case-title">
       <span>{project.number} / {project.category}</span>
@@ -73,6 +73,6 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         <Image src={board.src} alt={board.alt} width={board.width ?? (slug === "katrankaari" ? 2000 : 1920)} height={board.height ?? (slug === "katrankaari" ? 1414 : 1080)} sizes="(max-width: 760px) 100vw, 82vw" preload={index === 0} quality={75} />
       </figure>)}
     </section>
-    <footer className="case-footer"><Link href={`/work#${slug}`}>← BACK TO {project.name.toUpperCase()}</Link><span>PROJECT {project.number} / A SQUARE DESIGNS</span></footer>
+    <footer className="case-footer"><Link href={`/branding#${slug}`}>← BACK TO {project.name.toUpperCase()}</Link><span>PROJECT {project.number} / A SQUARE DESIGN</span></footer>
   </main>;
 }

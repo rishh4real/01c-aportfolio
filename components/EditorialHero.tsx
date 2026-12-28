@@ -4,14 +4,14 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 
 const navigation = [
-  { label: "Work", href: "#work" },
+  { label: "Work", href: "/work" },
   { label: "About", href: "#studio" },
   { label: "Clients", href: "#clients" },
   { label: "Contact", href: "#contact" },
 ];
 
 const workImages = [
-  { src: "/images/editorial/work/brand-bubbl.png", alt: "Bubbl identity and strategy project", href: "/work" },
+  { src: "/images/editorial/work/brand-bubbl.png", alt: "Bubbl identity and strategy project", href: "/branding" },
   { src: "/images/editorial/work/social-bubbl.png", alt: "Social media campaigns", href: "/social" },
   { src: "/images/editorial/work/digital-laptops.png", alt: "Digital and web development work", href: "/digital" },
   { src: "/images/editorial/work/visuals-mumbai.png", alt: "Photography and film visual work", href: "/visuals" },
@@ -57,7 +57,7 @@ function EditorialHeader() {
   return (
     <header className="editorial-header">
       <a href="#top" className="masthead" aria-label="A Square Design home">
-        <span className="masthead-name">A SQUARE DESIGNS</span>
+        <span className="masthead-name">A SQUARE DESIGN</span>
         <span className="masthead-sub">INDEPENDENT<br />CREATIVE STUDIO</span>
       </a>
       <nav aria-label="Main navigation" className="magazine-nav">
@@ -119,7 +119,7 @@ export function EditorialHero() {
         </div>
         <Image className="services-sign" src="/images/editorial/services-sign.png" alt="A Square Design graphic collage" width={1774} height={887} sizes="(max-width: 860px) 80vw, 36vw" quality={75} />
         <p className="services-strip" aria-label="Services">
-          <a href="/work">BRANDING</a><i aria-hidden="true" />
+          <a href="/branding">BRANDING</a><i aria-hidden="true" />
           <a href="/digital">DIGITAL</a><i aria-hidden="true" />
           <a href="/social">SOCIAL</a><i aria-hidden="true" />
           <span>INFLUENCE</span><i aria-hidden="true" />
@@ -152,7 +152,7 @@ export function EditorialHero() {
         </div>
         <div className="closing-copy">
           <p>CREATIVITY THAT<br />CONNECTS AND<br />LEAVES AN IMPRESSION.</p>
-          <small>A SQUARE DESIGNS<br />© 2026</small>
+          <small>A SQUARE DESIGN<br />© 2026</small>
         </div>
       </section>
 
@@ -215,7 +215,6 @@ export function EditorialHero() {
             </a>
             <a href="tel:+917042323641" aria-label="Call Aadishree Arora at +91 70423 23641" className="contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.2 3.5 4.6 6.1c-.8.8.2 4.1 2.4 7.2 2.3 3.2 5.6 5.4 6.5 4.6l2.7-2.6-2.9-3-1.8 1.3c-.9-.3-2.6-2.1-3.1-3L9.7 8 7.2 3.5Z" /></svg></a>
             <a href="https://wa.me/917042323641" target="_blank" rel="noreferrer" aria-label="Message Aadishree Arora on WhatsApp" className="contact-icon whatsapp-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.3 11.8a8.1 8.1 0 0 1-12 7.1L4 20l1.2-4.1a8.1 8.1 0 1 1 15.1-4.1Z" /><path d="M9 8.2c.2-.5.4-.5.7-.5h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4 0 .6l-.5.7c.5 1 1.3 1.8 2.3 2.2l.7-.5c.2-.1.4-.1.6 0l1.5.7c.3.1.4.3.4.5v.5c0 .3-.2.6-.5.7-.5.2-1.1.3-1.7.1-2.2-.6-4.9-3.1-5.6-5.2-.2-.6-.2-1.3.1-1.8Z" /></svg></a>
-            <a href="https://www.instagram.com/aadishreeee/?__pwa=1" target="_blank" rel="noreferrer" aria-label="Follow Aadishree Arora on Instagram" className="contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.8" r="1" /></svg></a>
             <a href="https://www.linkedin.com/in/aadishree-arora/" target="_blank" rel="noreferrer" aria-label="Connect with Aadishree Arora on LinkedIn" className="contact-icon linkedin-icon">in</a>
           </div>
           <Image className="contact-envelope" src="/images/editorial/contact-envelope.png" alt="Blue envelope with a colourful letter" width={1448} height={1086} sizes="(max-width: 860px) 65vw, 35vw" quality={75} />

@@ -15,9 +15,9 @@ export default function VisualsPage() {
   return (
     <main className="visuals-index">
       <header className="visuals-header">
-        <Link href="/" className="visuals-wordmark">A SQUARE DESIGNS</Link>
+        <Link href="/" className="visuals-wordmark">A SQUARE DESIGN</Link>
         <span>WORK / PHOTO &amp; FILM</span>
-        <Link href="/#work">← HOME</Link>
+        <Link href="/work">← WORK</Link>
       </header>
 
       <section className="visuals-title" aria-labelledby="visuals-heading">
