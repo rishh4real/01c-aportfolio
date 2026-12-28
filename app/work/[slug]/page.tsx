@@ -14,7 +14,7 @@ type Project = {
 
 const projects: Record<string, Project> = {
   "publication-typo-work": {
-    number: "06", name: "Publication Typo Work", category: "Publication design", intro: "An illustrated publication bringing Ahaana’s imaginary jungle to life.",
+    number: "06", name: "Ahaana’s Imaginary Jungle", category: "Publication design", intro: "An illustrated publication bringing Ahaana’s imaginary jungle to life.",
     palette: { base: "#eff2e8", surface: "#ffffff", ink: "#274a31" },
     boards: [{ src: "/images/publication-typo/cover.jpg", alt: "Ahaana’s Imaginary Jungle book cover", width: 1414, height: 2000 }, { src: "/images/publication-typo/lion-elephant.jpg", alt: "Illustrated book spread with a lion and elephant", width: 1132, height: 544 }, { src: "/images/publication-typo/langurs-leopard.jpg", alt: "Illustrated book spread with langurs and a leopard", width: 1104, height: 524 }],
   },
