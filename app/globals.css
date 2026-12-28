@@ -337,9 +337,9 @@ h1 { position: relative; width: 100%; height: 100%; margin: 0; }
 @media (prefers-reduced-motion: no-preference) { .services-sign { animation: services-float 6s ease-in-out infinite; } @keyframes services-float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -.35rem; } } }
 
 /* A softer studio palette, drawn from the Bubbl project. */
-:root { --cream: #fff4e9; --ink: #42210b; --blue: #59405a; --vermilion: #c7a9c6; --yellow: #a6dfbe; --display: "Helvetica Neue", Helvetica, Arial, sans-serif; --body: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+:root { --cream: #fff4e9; --ink: #111111; --blue: #59405a; --vermilion: #c7a9c6; --yellow: #a6dfbe; --display: "Helvetica Neue", Helvetica, Arial, sans-serif; --body: "Helvetica Neue", Helvetica, Arial, sans-serif; }
 body { background-image: none; }
-.about-page .story-content { color: #42210b; background: #d7c1d6; }
+.about-page .story-content { color: var(--ink); background: #d7c1d6; }
 .about-page .visionary-portrait { background: #d7c1d6; }
 .about-page .visionary-portrait span { background: #a6dfbe; }
 .about-page .visionary-portrait b { color: #fff4e9; }
@@ -353,7 +353,7 @@ body { background-image: none; }
 .brand-row-meta h2, .digital-project-copy h2, .social-project-heading h2, .case-title h1 { font-size: clamp(2rem, 3.8vw, 4.5rem); letter-spacing: -.04em; line-height: 1.05; }
 .visionary-email, .visuals-video-enquiry a { color: #59405a; border-color: #a0748f; }
 .contact-actions .contact-icon:nth-child(4) { animation-delay: 4.5s !important; }
-.work-hub { min-height: 100svh; padding: clamp(1.2rem, 4vw, 4rem); color: #42210b; background: #fff4e9; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+.work-hub { min-height: 100svh; padding: clamp(1.2rem, 4vw, 4rem); color: var(--ink); background: #fff4e9; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
 .work-hub-header { display: flex; justify-content: space-between; gap: 1rem; padding-bottom: 1rem; border-bottom: 1px solid #927e75; font-size: .8rem; font-weight: 700; }
 .work-hub a { color: inherit; text-decoration: none; }
 .work-hub-intro { padding: clamp(3rem, 7vw, 7rem) 0; }
@@ -363,7 +363,7 @@ body { background-image: none; }
 .work-hub-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
 .work-hub-grid a { display: flex; min-height: 15rem; flex-direction: column; justify-content: space-between; padding: clamp(1.5rem, 3vw, 3rem); background: #d7c1d6; transition: transform .2s ease, box-shadow .2s ease; }
 .work-hub-grid a:nth-child(2) { background: #a6dfbe; }.work-hub-grid a:nth-child(3) { background: #ffdfbe; }.work-hub-grid a:nth-child(4) { background: #e9dce8; }
-.work-hub-grid a:hover, .work-hub-grid a:focus-visible { transform: translateY(-.25rem); box-shadow: 0 .5rem 1.5rem #42210b22; }
+.work-hub-grid a:hover, .work-hub-grid a:focus-visible { transform: translateY(-.25rem); box-shadow: 0 .5rem 1.5rem #11111122; }
 .work-hub-grid h2 { margin: 1rem 0; font-size: clamp(2rem, 4vw, 4rem); font-weight: 600; letter-spacing: -.05em; }
 .work-hub-grid strong { font-size: .75rem; letter-spacing: .06em; }
 @media (max-width: 700px) { .work-hub-grid { grid-template-columns: 1fr; }.work-hub-grid a { min-height: 12rem; }.masthead-name { font-size: clamp(1rem, 4.8vw, 1.4rem); }.services-layout h2 { font-size: clamp(1.7rem, 6vw, 2.6rem); }.visionary-kicker { font-size: clamp(1.6rem, 7vw, 2.8rem) !important; } }
