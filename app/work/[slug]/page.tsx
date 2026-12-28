@@ -9,12 +9,17 @@ type Project = {
   category: string;
   intro: string;
   palette: { base: string; surface: string; ink: string };
-  boards: { src: string; alt: string }[];
+  boards: { src: string; alt: string; width?: number; height?: number }[];
 };
 
 const projects: Record<string, Project> = {
+  "publication-typo-work": {
+    number: "06", name: "Publication Typo Work", category: "Publication design", intro: "An illustrated publication bringing Ahaana’s imaginary jungle to life.",
+    palette: { base: "#eff2e8", surface: "#ffffff", ink: "#274a31" },
+    boards: [{ src: "/images/publication-typo/cover.jpg", alt: "Ahaana’s Imaginary Jungle book cover", width: 1414, height: 2000 }, { src: "/images/publication-typo/lion-elephant.jpg", alt: "Illustrated book spread with a lion and elephant", width: 1132, height: 544 }, { src: "/images/publication-typo/langurs-leopard.jpg", alt: "Illustrated book spread with langurs and a leopard", width: 1104, height: 524 }],
+  },
   katrankaari: {
-    number: "06", name: "Katrankaari", category: "Brand identity & exhibition", intro: "A visual identity and exhibition materials for a textile upcycling initiative.",
+    number: "07", name: "Katrankaari", category: "Brand identity & exhibition", intro: "A visual identity and exhibition materials for a textile upcycling initiative.",
     palette: { base: "#f7e9dd", surface: "#ffffff", ink: "#651529" },
     boards: [["introduction", "Katrankaari introduction and upcycled products"], ["banner-standee", "Katrankaari banner and standee designs"], ["exhibition", "Katrankaari exhibition stall"]].map(([name, alt]) => ({ src: `/images/katrankaari/${name}.jpg`, alt })),
   },
@@ -65,7 +70,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
     </section>
     <section className="case-gallery" aria-label={`${project.name} project boards`}>
       {project.boards.map((board, index) => <figure className={index === 0 ? "case-board case-board-lead" : "case-board"} key={board.src}>
-        <Image src={board.src} alt={board.alt} width={slug === "katrankaari" ? 2000 : 1920} height={slug === "katrankaari" ? 1414 : 1080} sizes="(max-width: 760px) 100vw, 82vw" preload={index === 0} quality={75} />
+        <Image src={board.src} alt={board.alt} width={board.width ?? (slug === "katrankaari" ? 2000 : 1920)} height={board.height ?? (slug === "katrankaari" ? 1414 : 1080)} sizes="(max-width: 760px) 100vw, 82vw" preload={index === 0} quality={75} />
       </figure>)}
     </section>
     <footer className="case-footer"><Link href={`/work#${slug}`}>← BACK TO {project.name.toUpperCase()}</Link><span>PROJECT {project.number} / A SQUARE DESIGNS</span></footer>
