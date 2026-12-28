@@ -315,3 +315,13 @@ h1 { position: relative; width: 100%; height: 100%; margin: 0; }
 
 /* Exact sequence: email → phone → WhatsApp → Instagram → LinkedIn. */
 .contact-actions .contact-icon { animation: none !important; }.contact-actions .contact-icon:nth-child(1) { animation: contact-icon-pulse 7.5s ease-in-out infinite !important; animation-delay: 0s !important; }.contact-actions .contact-icon:nth-child(2) { animation: contact-icon-pulse 7.5s ease-in-out infinite !important; animation-delay: 1.5s !important; }.contact-actions .contact-icon:nth-child(3) { animation: contact-icon-pulse 7.5s ease-in-out infinite !important; animation-delay: 3s !important; }.contact-actions .contact-icon:nth-child(4) { animation: contact-icon-pulse 7.5s ease-in-out infinite !important; animation-delay: 4.5s !important; }.contact-actions .contact-icon:nth-child(5) { animation: contact-icon-pulse 7.5s ease-in-out infinite !important; animation-delay: 6s !important; }
+
+/* A small editorial registration mark follows the pointer without hiding it. */
+.live-cursor { position: fixed; top: 0; left: 0; z-index: 9999; width: 0; height: 0; opacity: 0; pointer-events: none; transition: opacity .2s ease; }
+.live-cursor.is-visible { opacity: 1; }
+.live-cursor span { position: absolute; top: 10px; left: 10px; display: block; width: 20px; height: 20px; border: 2px solid #1646e8; border-radius: 50%; background: rgba(255, 222, 0, .7); transition: transform .2s ease, background .2s ease, border-radius .2s ease; }
+.live-cursor span::before, .live-cursor span::after { position: absolute; top: 50%; left: 50%; width: 10px; height: 2px; background: #1646e8; content: ""; transform: translate(-50%, -50%); }
+.live-cursor span::after { transform: translate(-50%, -50%) rotate(90deg); }
+.live-cursor.is-active span { transform: scale(1.45) rotate(45deg); border-radius: 20%; background: rgba(255, 77, 39, .7); }
+@media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) { .live-cursor { display: none; } }
+@media (prefers-reduced-motion: no-preference) { .services-sign { animation: services-float 6s ease-in-out infinite; } @keyframes services-float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -.35rem; } } }
